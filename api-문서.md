@@ -71,7 +71,7 @@
     "detailNotes": "issue 9 start",
     "tid" : "1"
 }
-
+```
 ## statistics
 * url: /statistics/
 * method: GET
