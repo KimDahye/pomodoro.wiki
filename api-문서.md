@@ -52,9 +52,9 @@
   * 성공하면 `{updatedID: "{tid}", NumOfUpdatedRows: "1", ErrorMessage: ""}`
   * 실패하면 `{insertedID: "-1", NumOfUpdatedRows: "0", ErrorMessage: "내용이 비어있습니다."}`
 
-## todo delete
-* url: /todo/{tid}
-* method: DELETE
+## todo complete
+* url: /todo/complete/{tid}
+* method: PUT
 * return
   * 성공하면 `{updatedID: "{tid}", NumOfUpdatedRows: "1", ErrorMessage: ""}`
   * 실패하면 `{insertedID: "-1", NumOfUpdatedRows: "0", ErrorMessage: "내용이 비어있습니다."}`
