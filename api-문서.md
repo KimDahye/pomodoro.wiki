@@ -4,7 +4,7 @@
 * method: POST
 * parmeter
 ```json
-{"contents": "빨래하기"}
+{"content": "빨래하기"}
 ```
 * return
   * 성공하면 `{updatedID: "1", NumOfUpdatedRows: "1", ErrorMessage: ""}`
@@ -15,7 +15,7 @@
 * method: PUT 
 * paramter
 ```json
-{"contents": "빨래하기 - 아이 옷"}
+{"content": "빨래하기 - 아이 옷"}
 ```
 * return
   * 성공하면 `{updatedID: "{wid}", NumOfUpdatedRows: "1", ErrorMessage: ""}`
@@ -35,7 +35,7 @@
 * method: POST
 * parmeter
 ```json
-{"contents": "빨래하기"}
+{"content": "빨래하기"}
 ```
 * return
   * 성공하면 `{updatedID: "1", NumOfUpdatedRows: "1", ErrorMessage: ""}`
@@ -46,7 +46,7 @@
 * method: PUT 
 * paramter
 ```json
-{"contents": "빨래하기 - 아이 옷"}
+{"content": "빨래하기 - 아이 옷"}
 ```
 * return
   * 성공하면 `{updatedID: "{tid}", NumOfUpdatedRows: "1", ErrorMessage: ""}`
